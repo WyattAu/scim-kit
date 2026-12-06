@@ -1,0 +1,14 @@
+# scim-kit
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [scim-kit](https://docs.rs/scim-kit): v?, 
+
+## Docs
+
+- [scim-kit site](https://scim-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/scim-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
