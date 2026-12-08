@@ -1,10 +1,10 @@
 # scim-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Self-contained SCIM 2.0 (RFC 7644) provisioning types, stores, and optional axum router. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [scim-kit](https://docs.rs/scim-kit): v?, 
+- [scim-kit](https://docs.rs/scim-kit): v1.0.0, Self-contained SCIM 2.0 (RFC 7644) provisioning types, stores, and optional axum router
 
 ## Docs
 
